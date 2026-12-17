@@ -1,27 +1,21 @@
-# Cache e arquivos compilados do Python
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Ambiente virtual
 .venv/
 venv/
 env/
 
-# Configurações da IDE (PyCharm / VS Code)
 .idea/
 .vscode/
 
-# Variáveis de ambiente e segredos
 .env
 .env.*
 
-# Bancos de dados locais e instâncias do Flask
 instance/
 *.db
 *.sqlite
 *.sqlite3
 
-# Arquivos temporários do sistema operacional (Windows)
 Thumbs.db
 desktop.ini
